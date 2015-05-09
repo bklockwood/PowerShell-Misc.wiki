@@ -1,0 +1,6 @@
+* Videos from [Powershell Summit 2014](https://www.youtube.com/playlist?list=PLfeA8kIs7Coehjg9cB6foPjBojLHYQGb_)
+* PS v5 [debugging video](https://www.youtube.com/watch?v=9s12jVG8cYI)
+* WMF 5 [April 2015 preview](https://www.microsoft.com/en-us/download/details.aspx?id=46889)
+* [Click-next admin](http://powershell.org/wp/2015/05/04/dealing-with-the-click-next-admin/)
+* 10 things about [OneGet](http://blogs.msdn.com/b/garretts/archive/2015/05/05/10-things-about-oneget-that-are-completely-different-than-you-think.aspx)
+* [PowerShell Gallery](http://www.powershellgallery.com/pages/GettingStarted)
